@@ -9,6 +9,7 @@ Basic contractors we can use; C_Gauss_elimination, C_Gauss-Seidel, C_krawczyk, C
 This project did an implementation of root finding using contractors in Julia (never heard of this coding language): https://github.com/JuliaIntervals/IntervalRootFinding.jl
 
 --- Casper
-- I've never heard of Julie either (Demet)
+--- I've never heard of Julie either (Demet)
+
 Found an interesting article with 'interval-Newton Generalized-Bisection (IN/GB)' method. For me, it started to make sense with yesterdays meeting :). 
 https://www.hindawi.com/journals/ijem/2013/768474/ref/
